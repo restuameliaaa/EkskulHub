@@ -75,3 +75,30 @@ footer {
     text-align: center;
     padding: 20px;
 }
+
+
+.kegiatan-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.kegiatan-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: left;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.kegiatan-card h3 {
+    color: #173b57;
+    margin-bottom: 15px;
+}
+
+.kegiatan-card p {
+    margin-bottom: 10px;
+    color: #52616b;
+}
+
